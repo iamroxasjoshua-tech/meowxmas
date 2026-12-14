@@ -279,11 +279,6 @@ body {
 @keyframes confettiFall {
   to { transform: translateY(110vh) rotate(720deg); }
 }
-
-@media (max-width: 380px) {
-  .content h1 { font-size: 1.15rem; }
-  .btn { font-size: 0.95rem; padding: 8px 12px; }
-
   @media (min-width: 900px) {
   #envelope { width: 360px; }
   .label { font-size: 1.8rem; }
@@ -291,5 +286,4 @@ body {
   .content h1 { font-size: 1.7rem; }
   .img-wrap { width: 220px; height: 220px; }
   .btn { font-size: 1.2rem; }
-  }
 }
