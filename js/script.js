@@ -54,6 +54,21 @@ for (let i = 0; i < 45; i++) {
   snowBox.appendChild(f);
 }
 
+const sounds = {
+  open:  new Audio('sounds/open.mp3'),
+  dodge: new Audio('sounds/boing.mp3'),
+  yes:   new Audio('sounds/yay.mp3'),
+  music: new Audio('sounds/jingle.mp3'),
+};
+sounds.music.loop = true;
+sounds.music.volume = 0.4;
+
+function play(name) {
+  const s = sounds[name];
+  s.currentTime = 0;
+  s.play().catch(() => {});
+}
+
 // ---------- Open envelope ----------
 let opened = false;
 envelope.addEventListener('click', () => {
